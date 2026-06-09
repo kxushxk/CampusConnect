@@ -5,9 +5,15 @@
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"],
+      "@/assets/*": ["./src/assets/*"],
+      "@/components/*": ["./src/assets/components/*"],
+      "@/contexts/*": ["./src/assets/contexts/*"],
+      "@/hooks/*": ["./src/assets/hooks/*"],
+      "@/integrations/*": ["./src/assets/integration/*"],
+      "@/integration/*": ["./src/assets/integration/*"],
+      "@/lib/*": ["./src/assets/lib/*"],
+      "@/pages/*": ["./src/assets/pages/*"]
     },
     "skipLibCheck": true,
     "strictNullChecks": false

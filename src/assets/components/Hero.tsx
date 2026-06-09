@@ -2,7 +2,6 @@ import { ArrowRight, Search, BookOpen, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "@/contexts/AuthContext";
-import sathyamaBlueprint from "@/assets/sathyabama-blueprint.jpg";
 
 const Hero = () => {
   const navigate = useNavigate();
@@ -45,8 +44,12 @@ const Hero = () => {
   return (
     <section className="relative overflow-hidden bg-gradient-hero">
       <div
-        className="absolute inset-0 opacity-[0.04] bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${sathyamaBlueprint})` }}
+        className="absolute inset-0 opacity-[0.06]"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 1px 1px, rgba(255,255,255,0.22) 1px, transparent 0)",
+          backgroundSize: "24px 24px",
+        }}
       />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 relative z-10">
         {/* Hero Content */}
